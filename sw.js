@@ -1,6 +1,6 @@
 // Caché del "shell" de la app para que abra rápido y sin conexión.
 // Los datos NO pasan por acá: van directo a api.github.com.
-const VERSION = 'servicios-v1';
+const VERSION = 'servicios-v2';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

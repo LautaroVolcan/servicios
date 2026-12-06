@@ -273,3 +273,7 @@ label.inline input:focus { border-color: var(--line-2); }
   dialog.sheet { margin: auto; width: 480px; }
   .sheet-inner { border-radius: 18px; padding-bottom: 22px; }
 }
+
+/* token oculto sin usar type=password (evita que Safari/Llavero autocompleten una contraseña) */
+.secret { -webkit-text-security: disc; text-security: disc; }
+.secret:focus { -webkit-text-security: none; text-security: none; }

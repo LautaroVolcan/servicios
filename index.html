@@ -144,7 +144,7 @@
         <span>Sincronización</span>
         <small>Los datos se guardan en <b>data.json</b> dentro de un repo privado tuyo.</small>
         <label class="inline"><span>Repo</span><input id="cfgRepo" autocomplete="off" spellcheck="false" placeholder="lautarovolcan/servicios-data"></label>
-        <label class="inline"><span>Token</span><input id="cfgToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+        <label class="inline"><span>Token</span><input id="cfgToken" class="secret" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" placeholder="github_pat_…"></label>
         <div class="row-btns">
           <button type="button" class="btn primary" id="cfgSave">Guardar y sincronizar</button>
           <a class="btn ghost" id="tokenLink" target="_blank" rel="noopener">Crear token</a>
@@ -177,7 +177,7 @@
         <li>Generalo, copialo y pegalo acá.</li>
       </ol>
       <label class="inline"><span>Repo</span><input id="wRepo" autocomplete="off" spellcheck="false" value="lautarovolcan/servicios-data"></label>
-      <label class="inline"><span>Token</span><input id="wToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></label>
+      <label class="inline"><span>Token</span><input id="wToken" class="secret" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" placeholder="github_pat_…"></label>
       <p class="small err" id="wStatus"></p>
       <div class="row-btns">
         <button class="btn primary" id="wConnect">Conectar</button>

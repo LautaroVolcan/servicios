@@ -630,7 +630,7 @@ $('#defPlus').addEventListener('click', () => setDefault(1));
 
 async function connect(repo, token, statusEl) {
   repo = repo.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '');
-  token = token.trim();
+  token = token.replace(/[\s\u200B-\u200D\uFEFF"'`]/g, '').replace(/^Bearer/i, '');  // limpia espacios, caracteres invisibles y comillas al pegar
   if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) { statusEl.textContent = 'Repo con formato usuario/repo'; return false; }
   if (!token) { statusEl.textContent = 'Falta el token'; return false; }
   state.cfg = { repo, token }; saveJSON(LS.cfg, state.cfg);
